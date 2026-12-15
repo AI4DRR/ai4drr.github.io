@@ -8,9 +8,9 @@ https://ai4drr.github.io/
 
 ## Purpose
 
-AI4DRR is a hub to showcase experiments, prototypes, and proofs of concept exploring how Artificial Intelligence (AI) and Machine Learning (ML) can support Disaster Risk Reduction (DRR).
+AI4DRR is the UNDRR Design & Tech team's open hub to showcase experiments, prototypes, and proofs of concept in Artificial Intelligence (AI) and Machine Learning (ML) to support Disaster Risk Reduction (DRR).
 
-Our work combines practical experimentation with academic and methodological rigour, applying sound research methods, transparent approaches, and critical evaluation to explore new ways of understanding risk, strengthening preparedness, improving situational awareness, and supporting better decision-making for DRR.
+The team's work combines practical experimentation with academic and methodological rigour, applying sound research methods, transparent approaches, and critical evaluation to explore new ways of understanding risk, strengthening preparedness, improving situational awareness, and supporting better decision-making for DRR.
 
 ## Editing the Website
 
